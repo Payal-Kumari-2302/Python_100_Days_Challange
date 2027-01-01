@@ -147,9 +147,3 @@ Learning Python
 
 ---
 
-### 🎯 Practice Reminder
-- Try first, then check the solution.
-- Understand the logic behind every program.
-- Practice coding regularly.
-
-**Consistency > Perfection 🚀**
