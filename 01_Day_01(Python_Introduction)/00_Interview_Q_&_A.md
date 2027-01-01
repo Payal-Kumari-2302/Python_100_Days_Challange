@@ -1,55 +1,66 @@
-# 🐍 Day 01 – Python Introduction
+# 🐍 Python Introduction
 
-## 📌 1. What is Python? ⭐
+## 1. What is Python? ⭐⭐⭐
 Python is a high-level, interpreted, general-purpose programming language. It is easy to learn and has simple syntax.
 
-**Example:** Python is used to develop websites, applications and AI projects.
+**Example:**
+```python
+print("Hello, World!")
+```
 
-## 📌 2. Who developed Python? ⭐
-Python was developed by **Guido van Rossum**.
+## 2. History of Python ⭐⭐
+Python was created in the late 1980s and first released in 1991. It was designed to make programming simple and readable.
 
-**Example:** Guido van Rossum started developing Python in 1989.
+## 3. Who Developed Python? ⭐⭐⭐
+Python was developed by **Guido van Rossum**, a Dutch programmer.
 
-## 📌 3. When was Python released?
-Python was first officially released in **1991**.
+## 4. Why is Python Called Python? ⭐
+Python was named after the British comedy show **Monty Python's Flying Circus**, not after the snake.
 
-**Example:** Python 1.0 was released in 1994.
+## 5. Features of Python ⭐⭐⭐
+Python has simple syntax, is easy to learn, portable, open-source and supports object-oriented programming.
 
-## 📌 4. Why is Python called Python?
-Python is named after the British comedy television show **Monty Python's Flying Circus**, not after the snake.
+**Example:**
+```python
+print("Python is easy")
+```
 
-## 📌 5. What are the main features of Python? ⭐
-Python has several important features:
-- Easy to learn and read.
-- High-level language.
-- Interpreted language.
-- Object-oriented.
-- Open-source.
-- Platform-independent.
-- Dynamically typed.
+## 6. Advantages of Python ⭐⭐⭐
+- Easy to learn and understand.
+- Requires fewer lines of code.
+- Supports multiple programming styles.
+- Has a large community and many libraries.
 
-## 📌 6. Is Python a high-level language? ⭐
-Yes, Python is a high-level programming language because its syntax is easy for humans to understand.
+## 7. Disadvantages of Python ⭐⭐
+- Slower than some compiled languages.
+- Uses more memory in some applications.
+- Not ideal for every mobile application.
 
-**Example:** `print("Hello World")`
+## 8. Applications of Python ⭐⭐⭐
+Python is used in:
+- Web Development
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Automation
+- Game Development
 
-## 📌 7. Is Python an interpreted language? ⭐
-Yes, Python is generally called an interpreted language because its code is executed through the Python interpreter.
+## 9. What is Python Used For? ⭐⭐⭐
+Python is used to develop websites, analyze data, automate tasks and build AI applications.
 
-**Example:** `print("Hello")`
+**Example:** Python can automate repetitive tasks like renaming files.
 
-## 📌 8. Is Python open-source?
-Yes, Python is an open-source programming language. Anyone can use, modify and distribute it according to its license.
+## 10. Is Python a Programming Language? ⭐⭐⭐
+Yes, Python is a general-purpose programming language used to create software and applications.
 
-**Example:** Python can be downloaded and used for free.
+## 11. Is Python Interpreted or Compiled? ⭐⭐⭐
+Python is generally called an interpreted language. Its code is compiled into bytecode and then executed by the Python Virtual Machine (PVM).
 
-## 📌 9. Is Python platform-independent? ⭐
-Yes, Python is platform-independent because Python programs can run on different operating systems with a compatible Python environment.
+## 12. Is Python High-Level or Low-Level? ⭐⭐⭐
+Python is a high-level programming language because its syntax is easy for humans to read and understand.
 
-**Example:** Windows, Linux and macOS.
-
-## 📌 10. What is dynamically typed language? ⭐
-Python is dynamically typed because we do not need to declare the variable's data type explicitly.
+## 13. Is Python Dynamically Typed? ⭐⭐⭐
+Yes, Python is dynamically typed because we do not need to declare the variable's data type explicitly.
 
 **Example:**
 ```python
@@ -57,88 +68,61 @@ x = 10
 x = "Hello"
 ```
 
-## 📌 11. What are the applications of Python? ⭐
-Python is used in:
-- Web Development
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Automation
-- Game Development
-- Software Development
+## 14. Is Python Case-Sensitive? ⭐⭐⭐
+Yes, Python is case-sensitive. Uppercase and lowercase letters are treated differently.
 
-**Example:** Django is used for web development, while Pandas is used for data analysis.
+**Example:**
+```python
+name = "Payal"
+Name = "Kumari"
+```
+Here, `name` and `Name` are two different variables.
 
-## 📌 12. What are the advantages of Python? ⭐
-- Simple and readable syntax.
-- Large library support.
-- Free and open-source.
-- Cross-platform compatibility.
-- Large developer community.
+## 15. Is Python Open-Source? ⭐⭐⭐
+Yes, Python is open-source and free to use. Anyone can download, use and modify its source code according to its license.
 
-**Example:** Python allows developers to create applications with fewer lines of code.
+## 16. What is the Latest Version of Python? ⭐⭐
+Python 3 is the current major version series. Python releases new versions with improvements and bug fixes.
 
-## 📌 13. What are the disadvantages of Python?
-- Slower execution compared to some compiled languages.
-- Higher memory consumption in some applications.
-- Not ideal for every mobile or system-level application.
-
-**Example:** C and C++ are often preferred for performance-critical applications.
-
-## 📌 14. What is Python IDE?
-IDE stands for Integrated Development Environment. It provides tools to write, run and debug programs.
-
-**Example:** PyCharm, Spyder and IDLE.
-
-## 📌 15. What is Python Interpreter? ⭐
-A Python interpreter is a program that executes Python code.
-
-**Example:** CPython is the most widely used Python implementation.
-
-## 📌 16. What is the difference between Python 2 and Python 3? ⭐
-
-| Python 2 | Python 3 |
-|---|---|
-| Released in 2000 | Released in 2008 |
-| Uses `print "Hello"` | Uses `print("Hello")` |
-| No longer supported | Actively maintained |
-
-## 📌 17. What is the difference between Compiler and Interpreter? ⭐
-
-| Compiler | Interpreter |
-|---|---|
-| Translates code before execution. | Executes code through an interpreter. |
-| Often produces machine code or another target form. | Commonly executes code through a runtime. |
-| Example: C compiler. | Example: Python interpreter. |
-
-## 📌 18. Why is Python popular?
-Python is popular because it is easy to learn, has simple syntax and supports many application areas.
-
-**Example:** Developers use Python for AI, automation and web development.
-
-## 📌 19. Is Python object-oriented?
-Yes, Python supports object-oriented programming (OOP), which organizes code using classes and objects.
-
-**Example:** A `Student` class can represent student information.
-
-## 📌 20. What is the difference between Python and C? ⭐
+## 17. Python vs C ⭐⭐
 
 | Python | C |
 |---|---|
-| High-level language. | Procedural, general-purpose language. |
-| Dynamically typed. | Statically typed. |
-| Generally slower. | Generally faster. |
-| Easier syntax. | More explicit syntax. |
+| High-level language | Procedural programming language |
+| Dynamically typed | Statically typed |
+| Easier syntax | Comparatively complex syntax |
+| Generally slower | Generally faster |
+
+## 18. Python vs Java ⭐⭐
+
+| Python | Java |
+|---|---|
+| Dynamically typed | Statically typed |
+| Simple syntax | Comparatively lengthy syntax |
+| Generally interpreted | Compiled to bytecode and run on JVM |
+| Indentation defines code blocks | Braces define code blocks |
+
+## 19. What is PEP 8? ⭐⭐
+PEP 8 is the official style guide for Python code. It provides coding conventions to make Python code readable and consistent.
+
+**Example:**
+```python
+student_name = "Payal"
+```
+
+## 20. What is Guido van Rossum's Contribution? ⭐⭐
+Guido van Rossum created Python and released its first version in 1991. He is known as the creator of Python.
 
 ---
 
-## 🎯 Interview Preparation Priority
+### 📌 Important Interview Revision
 
-- ⭐⭐⭐ Must Prepare – Questions 1, 2, 5, 7, 9, 10, 11, 12, 15, 17.
-- ⭐⭐ Important – Questions 6, 8, 13, 14, 16, 19, 20.
-- ⭐ Additional – Questions 3, 4, 18.
+- **Creator:** Guido van Rossum
+- **First Release:** 1991
+- **Language Type:** High-Level
+- **Programming Style:** Object-Oriented, Procedural and Functional
+- **Typing:** Dynamically Typed
+- **Nature:** Open-Source
+- **Case-Sensitive:** Yes
+- **Official Style Guide:** PEP 8
 
-**Note:** No question is guaranteed in every interview. These are high-priority foundational questions.
-
-## 📚 Day 01 Learning Goal
-Understand Python's introduction, history, features, applications and basic concepts.
