@@ -4,10 +4,6 @@
 
 This year, I am taking a step towards improving my programming skills, strengthening my fundamentals, and becoming more confident in coding.
 
-📅 **Challenge Start Date:** 01 January 2027
-🏁 **Challenge End Date:** 10 April 2027
-⏳ **Duration:** 100 Days
-
 ## 🎯 Objectives
 
 - 💡 Develop strong programming fundamentals.
